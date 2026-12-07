@@ -33,7 +33,7 @@ I've been building fast, useful, and minimal web applications and services since
 - 🔒 [**SSLko**](https://github.com/OzzyCzech/sslko/) – Parse SSL/TLS certificate details from a remote host.
 - 👾 [**Diggy**](https://github.com/OzzyCzech/diggy/) – Flexible, multi-backend JavaScript DNS resolver.
 - 📄 [**mreader**](https://github.com/OzzyCzech/mreader) – Extract clean Markdown from any URL.
-- 🎬 [**Captio**](https://github.com/OzzyCzech/captio) – Video transcripts for humans and AI agents — fetch YouTube captions as text, Markdown, JSON, SRT or WebVTT.
+- 🎬 [**ReadTube**](https://github.com/OzzyCzech/readtube) – YouTube transcript and subtitle downloader for humans and AI agents — fetch YouTube captions as text, Markdown, JSON, SRT or WebVTT.
 - 🔑 [**pux-to-html**](https://github.com/OzzyCzech/pux-to-html) – Convert 1Password (1PUX) exports to plain HTML.
 
 #### 🐘 PHP Libraries
